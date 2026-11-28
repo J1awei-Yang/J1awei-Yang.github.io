@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiawei Yang (杨镓溦)</title>
+  <meta name="description" content="Jiawei Yang, Ph.D. student at Renmin University of China, working on LLM agent security.">
+  <link rel="icon" href="assets/img/profile.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="#">Jiawei Yang</a>
+    <nav class="site-nav">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
+      <a href="#honors">Honors</a>
+    </nav>
+  </div>
+</header>
+
+<main class="inner">
+
+  <section class="about">
+    <img class="user-picture" src="assets/img/profile.jpg" alt="Jiawei Yang">
+    <div>
+      <h1>Jiawei Yang (<span class="kaiti">杨镓溦</span>)</h1>
+      <div class="line">Ph.D. Student in Computer Science and Technology</div>
+      <div class="line">School of Information, <span class="org">Renmin University of China</span></div>
+      <div class="line">Advisor: Prof. Xun Liang</div>
+      <div class="line"><i class="fa-solid fa-envelope"></i> <a href="mailto:j1aweiyang@ruc.edu.cn">j1aweiyang@ruc.edu.cn</a></div>
+    </div>
+  </section>
+
+  <div class="social-bar">
+    <a href="mailto:j1aweiyang@ruc.edu.cn"><i class="fa-solid fa-envelope"></i>Email</a>
+    <a href="https://github.com/J1awei-Yang" target="_blank"><i class="fa-brands fa-github"></i>GitHub</a>
+  </div>
+
+  <div class="section-title" id="about">About Me</div>
+  <p>
+    I am a Ph.D. student at the School of Information,
+    <a href="https://www.ruc.edu.cn/" target="_blank">Renmin University of China</a>,
+    advised by Prof. Xun Liang. Before that, I received my B.E. degree in Computer Science and Technology from
+    <a href="https://www.qdu.edu.cn/" target="_blank">Qingdao University</a>, ranking <b>1/209</b> in my major.
+  </p>
+  <p>
+    My research focuses on the <b>security of LLM agents</b>. I am currently most interested in
+    personal-assistant agents such as <b>OpenClaw</b>, with an emphasis on privacy protection and tool-permission management.
+    I have also worked on retrieval-augmented generation (RAG), LLM memory systems, and efficient inference.
+  </p>
+  <div class="bio-quote">"Making personal AI agents safe and trustworthy."</div>
+
+  <div class="section-title" id="education">Education</div>
+  <div class="timeline-item">
+    <span class="date-pill">2024.09 – Present</span>
+    <span class="timeline-content">
+      <b>Ph.D.</b> in Computer Science and Technology, School of Information, Renmin University of China<br>
+      <span class="sub">Research: LLM Agent Security · Advisor: Prof. Xun Liang</span>
+    </span>
+  </div>
+  <div class="timeline-item">
+    <span class="date-pill">2020.09 – 2024.06</span>
+    <span class="timeline-content">
+      <b>B.E.</b> in Computer Science and Technology, College of Computer Science and Technology, Qingdao University<br>
+      <span class="sub">Ranking: 1/209 (top 0.48%)</span>
+    </span>
+  </div>
+
+  <div class="section-title" id="publications">Publications &amp; Preprints</div>
+
+  <div class="pub-group">Publications</div>
+
+  <div class="pub-item">
+    <span class="pub-title">Empowering Large Language Models to Set up a Knowledge Retrieval Indexer via Self-Learning</span>
+    <span class="venue">TKDE 2026</span>
+    <div class="pub-desc">A general Pseudo-Graph indexing mechanism in which LLMs build knowledge mind maps to link documents, improving F1 by up to 15.85% over KGP-LLaMA on fact QA and hallucination correction.</div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2405.16933" target="_blank"><i class="fa-solid fa-file-pdf"></i> Paper</a></div>
+  </div>
+
+  <div class="pub-item">
+    <span class="pub-title">SEAP: Training-free Sparse Expert Activation Pruning Unlock the Brainpower of Large Language Models</span>
+    <span class="venue">AAAI 2026</span>
+    <div class="pub-desc">Training-free, task-aware pruning that uses clustering patterns of hidden states and activations; outperforms WandA and FLAP by over 20% at 50% pruning, with only 2.2% degradation at 20% sparsity.</div>
+    <div class="pub-links">
+      <a href="https://arxiv.org/abs/2503.07605" target="_blank"><i class="fa-solid fa-file-pdf"></i> Paper</a>
+      <a href="https://github.com/IAAR-Shanghai/SEAP" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+    </div>
+  </div>
+
+  <div class="pub-item">
+    <span class="pub-title">SafeRAG: Benchmarking Security in Retrieval-Augmented Generation of Large Language Model</span>
+    <span class="venue">ACL 2025</span>
+    <div class="pub-desc">The first benchmark dedicated to RAG security, covering silver noise, inter-context conflict, soft ad, and white Denial-of-Service attacks, which reveals significant vulnerabilities in mainstream RAG components.</div>
+    <div class="pub-links">
+      <a href="https://arxiv.org/abs/2501.18636" target="_blank"><i class="fa-solid fa-file-pdf"></i> Paper</a>
+      <a href="https://github.com/IAAR-Shanghai/SafeRAG" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+    </div>
+  </div>
+
+  <div class="pub-item">
+    <span class="pub-title">MemOS: A Memory OS for AI System</span>
+    <span class="venue pending">Preprint</span>
+    <div class="pub-desc">A memory operating system that unifies heterogeneous memory resources via the MemCube abstraction, giving LLMs long-term memory, controllability, and continual learning.</div>
+    <div class="pub-links">
+      <a href="https://arxiv.org/abs/2507.03724" target="_blank"><i class="fa-solid fa-file-pdf"></i> Paper</a>
+      <a href="https://github.com/MemTensor/MemOS" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+    </div>
+  </div>
+
+  <div class="pub-group">Under Review &amp; In Preparation</div>
+
+  <div class="pub-item">
+    <span class="pub-title">SentinelClaw: Adaptive Permission Management for Clawed Personal Assistant</span>
+    <span class="venue pending">Under Review</span>
+    <div class="pub-desc">A semantic "tool-permission vector space" with dynamic multi-head attention that adapts tool permissions as user intent evolves over a conversation; achieves state-of-the-art results on the EAB benchmark.</div>
+  </div>
+
+  <div class="pub-item">
+    <span class="pub-title">SurveyX: Academic Survey Automation via Large Language Models</span>
+    <span class="venue pending">Under Review</span>
+    <div class="pub-desc">An automated survey-writing system with AttributeTree preprocessing, online literature retrieval, and two-stage generation, approaching human-expert quality.</div>
+    <div class="pub-links">
+      <a href="https://arxiv.org/abs/2502.14776" target="_blank"><i class="fa-solid fa-file-pdf"></i> Paper</a>
+      <a href="https://github.com/IAAR-Shanghai/SurveyX" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+      <a href="https://github.com/IAAR-Shanghai/SurveyX" target="_blank"><img src="https://img.shields.io/github/stars/IAAR-Shanghai/SurveyX?style=social" alt="GitHub stars"></a>
+    </div>
+  </div>
+
+  <div class="pub-item">
+    <span class="pub-title">Privacy Leakage Detection via Steerable Vector of Clawed Agent</span>
+    <span class="venue pending">In Preparation</span>
+    <div class="pub-desc">Detects personal-privacy leakage risks by injecting steering vectors during agent reasoning, and proposes "patch vectors" for privacy protection.</div>
+  </div>
+
+  <div class="section-title" id="honors">Honors &amp; Awards</div>
+  <div class="timeline-item">
+    <span class="date-pill">2023.05</span>
+    <span class="timeline-content"><span class="highlight"><i class="fa-solid fa-medal"></i> Bronze Medal</span>, The 48th ACM-ICPC Asia Regional Contest (Shaanxi)</span>
+  </div>
+  <div class="timeline-item">
+    <span class="date-pill">2022.10</span>
+    <span class="timeline-content"><span class="highlight"><i class="fa-solid fa-trophy"></i> Gold Medal</span>, National Finals, The 4th National College Students Algorithm Design and Programming Challenge</span>
+  </div>
+  <div class="timeline-item">
+    <span class="date-pill">2021 – 2022</span>
+    <span class="timeline-content"><span class="highlight"><i class="fa-solid fa-award"></i> National Scholarship</span> for Undergraduates</span>
+  </div>
+  <div class="timeline-item">
+    <span class="date-pill">Undergraduate</span>
+    <span class="timeline-content"><span class="highlight"><i class="fa-solid fa-award"></i> Outstanding Student</span> of Shandong Province</span>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  &copy; 2026 Jiawei Yang · Last updated: Nov 2026
+</footer>
+
+</body>
+</html>
